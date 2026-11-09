@@ -84,7 +84,7 @@ object MindfulWidgets {
             v.setOnClickPendingIntent(R.id.period_minus, adjust(ctx, id, "period", -1, 33))
             v.setOnClickPendingIntent(R.id.period_plus, adjust(ctx, id, "period", +1, 34))
         }
-        val open = Intent(ctx, com.freedomfighter.readersmindful.MainActivity::class.java)
+        val open = Intent(ctx, com.freedomfighter.readersmindful.MainActivity::class.java).setAction(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
         v.setOnClickPendingIntent(R.id.interval_body, WidgetUi.activity(ctx, open, 1))
         v.setOnClickPendingIntent(R.id.period_body, WidgetUi.activity(ctx, open, 2))
         mgr.updateAppWidget(id, v)

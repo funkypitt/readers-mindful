@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup (Android 6-11): keep the schedule and the settings, leave out the custom
+     bowl recording, which could blow the 25 MB quota and cancel the whole backup. -->
+<full-backup-content>
+    <exclude domain="file" path="custom_bell" />
+    <exclude domain="file" path="custom_bell.tmp" />
+</full-backup-content>

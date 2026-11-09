@@ -44,7 +44,7 @@ export JAVA_HOME=/path/to/jdk-21
 ./gradlew assembleDebug
 ```
 
-minSdk 26, targetSdk 34. Bell recordings in `app/src/main/res/raw` are those of Retreat Timer.
+minSdk 26, targetSdk 36. Bell recordings in `app/src/main/res/raw` are those of Retreat Timer.
 
 ## Crédits / Credits
 

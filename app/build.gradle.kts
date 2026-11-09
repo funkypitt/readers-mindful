@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "com.freedomfighter.readersmindful"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.freedomfighter.readersmindful"
         minSdk = 26
-        targetSdk = 34
-        versionCode = 5
-        versionName = "1.2.0"
+        targetSdk = 36
+        versionCode = 6
+        versionName = "1.3.0"
     }
 
     buildTypes { release { isMinifyEnabled = false } }

@@ -184,7 +184,11 @@ class BellService : Service() {
 
     private fun goForeground() {
         val n = buildNotification()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) startForeground(NOTIF_ID, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK) else startForeground(NOTIF_ID, n)
+        // Android 12+ ForegroundServiceStartNotAllowedException (an IllegalStateException) if the
+        // start came from the background by a path the OS refuses: ring all the same, don't crash.
+        runCatching {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) startForeground(NOTIF_ID, n, ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK) else startForeground(NOTIF_ID, n)
+        }
     }
 
     private fun pushNotification() = (getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager).notify(NOTIF_ID, buildNotification())
@@ -195,7 +199,7 @@ class BellService : Service() {
         nm.createNotificationChannel(NotificationChannel(CHANNEL_ID, getString(R.string.channel), NotificationManager.IMPORTANCE_LOW).apply {
             description = getString(R.string.channel_desc); setSound(null, null); enableVibration(false)
         })
-        val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+        val open = PendingIntent.getActivity(this, 0, Intent(this, MainActivity::class.java).setAction(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER), PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val interval = Session.intervalRunning(this); val period = Session.periodRunning(this)
         val lines = buildList {
             if (interval) add(getString(R.string.notif_interval, Session.intervalMin(this@BellService), clock(Session.nextInterval(this@BellService).second)))
@@ -251,7 +255,8 @@ class BellService : Service() {
         fun intent(ctx: Context, action: String, minutes: Int = 0, bellId: Int = -1): Intent =
             Intent(ctx, BellService::class.java).setAction(action).putExtra(EXTRA_MINUTES, minutes).putExtra(Alarms.EXTRA_BELL_ID, bellId)
 
-        fun send(ctx: Context, action: String, bellId: Int = -1) = ContextCompat.startForegroundService(ctx, intent(ctx, action, bellId = bellId))
+        /** A start the OS refuses from the background (ForegroundServiceStartNotAllowedException) is dropped, not a crash. */
+        fun send(ctx: Context, action: String, bellId: Int = -1) { runCatching { ContextCompat.startForegroundService(ctx, intent(ctx, action, bellId = bellId)) } }
         fun startInterval(ctx: Context, minutes: Int) = ContextCompat.startForegroundService(ctx, intent(ctx, ACTION_START_INTERVAL, minutes))
         fun startPeriod(ctx: Context, minutes: Int) = ContextCompat.startForegroundService(ctx, intent(ctx, ACTION_START_PERIOD, minutes))
         fun stopInterval(ctx: Context) = send(ctx, ACTION_STOP_INTERVAL)
