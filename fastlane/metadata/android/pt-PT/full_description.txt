@@ -1,0 +1,15 @@
+Uma aplicação a preto e branco, só de texto, para as três coisas que quem medita pede a uma taça, pensada para os telemóveis e-ink e para quem quer o menor número de toques possível. Sem ícones, sem cores: branco sobre preto ou preto sobre branco, serif, sans ou mono, três tamanhos de texto. Faz parte da família de apps Reader's (Reader's Launcher, Notes, Tasks, Calendar…). Construída sobre a mecânica de sino fiável do Retreat Timer.
+
+• Uma taça a cada X minutos: um único toque, vez após vez, até parar. As taças são contadas desde o início da sessão, nunca desde a taça anterior, por isso nunca se desviam do relógio.
+• Meditar X minutos: silêncio, e três taças no fim, com uma linha fina que mostra em que ponto vai a sessão.
+• Taças a horas fixas: todos os dias às horas escolhidas, um toque ou três.
+
+A taça é uma única escolha global entre cinco gravações de volume igualado (taça tibetana, taça cantante, taça gongo, Satipanya, enpleineconscience.ch) ou o seu próprio ficheiro mp3 ou wav. Nas definições, toque numa taça para a ouvir.
+
+Tocar à hora, aconteça o que acontecer: cada taça é armada como um alarme de despertador, o único tipo que o Android dispara com exatidão mesmo em sono profundo; este acorda um serviço em primeiro plano sob um wake lock; a gravação toca no canal de alarme, atravessando o modo silencioso e o Não incomodar; tudo é rearmado após um reinício, uma mudança de hora ou uma atualização; as definições oferecem num toque a isenção da otimização da bateria.
+
+Um widget padrão de ecrã principal para qualquer launcher: menos · minutos · mais · ▶ numa linha por função, uma contagem decrescente em direto enquanto decorre. O Reader's Launcher mostra o mesmo no seu mosaico «atenção plena».
+
+Sem rede, sem conta, sem rastreio. Inglês, francês, alemão, espanhol, português, russo. Software livre, licença MIT.
+
+Pierre Gallaz · desenvolvido com Claude Code

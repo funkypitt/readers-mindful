@@ -1,0 +1,15 @@
+Una aplicación en blanco y negro, solo de texto, para las tres cosas que quien medita le pide a un cuenco, pensada para los teléfonos e-ink y para quien quiere el menor número de toques posible. Sin iconos, sin colores: blanco sobre negro o negro sobre blanco, serif, sans o mono, tres tamaños de texto. Forma parte de la familia de apps Reader's (Reader's Launcher, Notes, Tasks, Calendar…). Construida sobre la fiable mecánica de campana de Retreat Timer.
+
+• Un cuenco cada X minutos: un solo toque, una y otra vez, hasta que se pare. Los cuencos se cuentan desde el inicio de la sesión, nunca desde el cuenco anterior, así que nunca se desvían del reloj.
+• Meditar X minutos: silencio, y tres cuencos al final, con una línea fina que muestra por dónde va la sesión.
+• Cuencos a horas fijas: cada día a las horas elegidas, un toque o tres.
+
+El cuenco es una única elección global entre cinco grabaciones de volumen igualado (cuenco tibetano, cuenco cantor, cuenco gong, Satipanya, enpleineconscience.ch) o un archivo mp3 o wav propio. En los ajustes, basta tocar un cuenco para escucharlo.
+
+Sonar a la hora, pase lo que pase: cada cuenco se programa como una alarma de despertador, la única que Android dispara con exactitud incluso en reposo profundo; esta despierta un servicio en primer plano bajo un wake lock; la grabación suena por el canal de alarma, a través del modo silencio y de No molestar; todo se reprograma tras un reinicio, un cambio de hora o una actualización; los ajustes ofrecen en un toque la exención de la optimización de batería.
+
+Un widget estándar de pantalla de inicio para cualquier launcher: menos · minutos · más · ▶ en una línea por función, una cuenta atrás en directo mientras está en marcha. Reader's Launcher muestra lo mismo en su mosaico «atención».
+
+Sin red, sin cuenta, sin rastreo. Inglés, francés, alemán, español, portugués, ruso. Software libre, licencia MIT.
+
+Pierre Gallaz · desarrollado con Claude Code

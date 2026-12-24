@@ -1,0 +1,15 @@
+Eine schwarz-weiße App nur aus Text für die drei Dinge, die Meditierende von einer Klangschale erwarten – gemacht für E-Ink-Telefone und für alle, die mit möglichst wenig Tippen auskommen wollen. Keine Symbole, keine Farben: Weiß auf Schwarz oder Schwarz auf Weiß, Serif, Sans oder Mono, drei Schriftgrößen. Teil der Reader's-App-Familie (Reader's Launcher, Notes, Tasks, Calendar…). Aufgebaut auf der bewährten Glockenmechanik von Retreat Timer.
+
+• Eine Klangschale alle X Minuten: ein Anschlag, immer wieder, bis zum Stopp. Die Klangschalen werden ab Beginn der Sitzung gezählt, nie ab der vorherigen, sie laufen der Uhr also nie davon.
+• X Minuten meditieren: Stille, dann drei Klangschalen am Ende; eine feine Linie zeigt, wie weit die Sitzung ist.
+• Klangschalen zu festen Zeiten: jeden Tag zu den gewählten Zeiten, ein Anschlag oder drei.
+
+Die Klangschale ist eine einzige Wahl für die ganze App, aus fünf in der Lautstärke angeglichenen Aufnahmen (tibetische Klangschale, singende Klangschale, Gong-Klangschale, Satipanya, enpleineconscience.ch) oder einer eigenen mp3- oder wav-Datei. In den Einstellungen eine Klangschale antippen, um sie zu hören.
+
+Pünktlich läuten, was auch geschieht: Jede Klangschale wird als Wecker-Alarm gestellt, die einzige Art, die Android auch im Tiefschlaf exakt auslöst; er weckt einen Vordergrunddienst unter einem Wake Lock; die Aufnahme spielt über den Alarmkanal, durch Lautlos-Modus und „Bitte nicht stören“ hindurch; nach einem Neustart, einer Zeitumstellung oder einem Update wird alles neu gestellt; die Einstellungen bieten die Ausnahme von der Akkuoptimierung mit einem Tippen an.
+
+Ein Standard-Widget für den Startbildschirm, für jeden Launcher: Minus · Minuten · Plus · ▶ auf einer Zeile pro Funktion, ein laufender Countdown während der Sitzung. Reader's Launcher zeigt dasselbe auf seiner Kachel „Achtsamkeit“.
+
+Kein Netz, kein Konto, kein Tracking. Englisch, Französisch, Deutsch, Spanisch, Portugiesisch, Russisch. Freie Software, MIT-Lizenz.
+
+Pierre Gallaz · entwickelt mit Claude Code
